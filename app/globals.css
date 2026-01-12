@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-green: #1D6F42;
+  --secondary-blue: #4A90D9;
+  --accent-gold: #C5A572;
+  --text-dark: #1A202C;
+  --text-muted: #64748B;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-text-dark;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* RTL support */
+  [dir="rtl"] {
+    direction: rtl;
+  }
+
+  [dir="rtl"] .ltr-content {
+    direction: ltr;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

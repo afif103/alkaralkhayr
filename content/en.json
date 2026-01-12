@@ -1,0 +1,95 @@
+{
+  "site": {
+    "title": "Alkar Al-Khayr",
+    "tagline": "Where Amanah Becomes Impact",
+    "description": "Building trust, serving communities, and creating lasting humanitarian impact across the Philippines"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "vision": "Vision",
+    "partners": "Partners",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Building Communities",
+    "subtitle": "Through Trust and Service",
+    "description": "Over 35 years of humanitarian leadership, 200+ mosques built, and countless lives touched across the Philippines.",
+    "cta_primary": "Learn More",
+    "cta_secondary": "View Projects"
+  },
+  "about": {
+    "title": "About Mahmud Afif Alkar",
+    "subtitle": "A Life of Service and Amanah",
+    "journey_title": "The Journey",
+    "background": "Palestinian humanitarian leader Mahmud Afif Alkar arrived in the Philippines in 1987 with a vision to serve Muslim communities and build lasting institutions of faith and education.",
+    "mission": "Since 1988, he has dedicated his life to developing sustainable charitable projects that strengthen communities, preserve Islamic values, and provide opportunities for Filipino Muslims across the nation.",
+    "values_title": "Core Values",
+    "value_amanah": "Amanah",
+    "value_amanah_desc": "Trustworthiness and responsibility in all actions",
+    "value_service": "Service",
+    "value_service_desc": "Selfless dedication to community welfare",
+    "value_sustainability": "Sustainability",
+    "value_sustainability_desc": "Building institutions that endure for generations"
+  },
+  "stats": {
+    "years": "Years of Service",
+    "mosques": "Mosques Built",
+    "projects": "Community Projects",
+    "beneficiaries": "Lives Impacted"
+  },
+  "projects": {
+    "title": "Projects & Accomplishments",
+    "subtitle": "Building Infrastructure for Faith and Education",
+    "view_all": "View All Projects",
+    "view_details": "View Details",
+    "categories": {
+      "mosque": "Mosque",
+      "school": "School",
+      "community": "Community Center",
+      "housing": "Housing"
+    }
+  },
+  "vision": {
+    "title": "Vision & Future",
+    "subtitle": "Building Toward a Formal Foundation",
+    "foundation_title": "The Path Forward",
+    "foundation_desc": "Alkar Al-Khayr is positioning to become a formal charitable foundation, expanding our reach and impact while maintaining the values of trust, transparency, and sustainable community development that have guided our work for over three decades."
+  },
+  "partners": {
+    "title": "Donors & Partners",
+    "subtitle": "Building Together",
+    "trust": "Built on Trust",
+    "trust_desc": "Every project reflects our commitment to transparency and accountability",
+    "impact": "Real Impact",
+    "impact_desc": "Your support directly transforms communities",
+    "transparency": "Full Transparency",
+    "transparency_desc": "Track how your contributions make a difference",
+    "cta": "Partner With Us"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's Build Something Together",
+    "name": "Your Name",
+    "email": "Email Address",
+    "message": "Message",
+    "send": "Send Message",
+    "info_title": "Contact Information",
+    "info_desc": "Reach out to learn more about our work or discuss partnership opportunities"
+  },
+  "footer": {
+    "tagline": "Building trust, serving communities",
+    "rights": "All rights reserved",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us"
+  },
+  "chat": {
+    "button": "Ask About Our Work",
+    "title": "Chat with Us",
+    "placeholder": "Ask about Mahmud Afif Alkar or our projects...",
+    "send": "Send",
+    "close": "Close"
+  }
+}
